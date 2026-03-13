@@ -1,0 +1,33 @@
+###############################################################################
+# terraform.tfvars.example — Copy to terraform.tfvars and fill in values
+###############################################################################
+
+# Core
+subscription_id = "aef65f68-df04-4e66-88a0-c7764d32b686"
+tenant_id       = "287ac9b9-5d68-49ae-9502-97a2d50dd6bc"
+location        = "eastus2"
+
+tags = {
+  environment = "student"
+  managed_by  = "terraform"
+  project     = "azure-import"
+}
+
+# SQL Server
+sql_admin_login    = "sqladmin"       # TODO: Verify actual admin login
+sql_admin_password = "CHANGE_ME"      # Set via TF_VAR_sql_admin_password env var instead
+
+# Key Vault
+key_vault_sku_name = "standard"
+
+# Redis Cache
+redis_sku_name = "Basic"  # TODO: Verify actual SKU
+redis_family   = "C"
+redis_capacity = 0
+
+# Storage
+storage_replication_type_primary   = "LRS"
+storage_replication_type_secondary = "RAGRS"
+
+# App Service
+app_service_sku_b1 = "B1"
