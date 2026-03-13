@@ -13,13 +13,13 @@ terraform {
     }
   }
 
-  # TODO: Configure remote backend for state management
-  # backend "azurerm" {
-  #   resource_group_name  = "terraform-state-rg"
-  #   storage_account_name = "tfstateaccount"
-  #   container_name       = "tfstate"
-  #   key                  = "azure-import.tfstate"
-  # }
+  backend "azurerm" {
+    resource_group_name  = "m37-student-subscription"
+    storage_account_name = "mmanthe37tfstate"
+    container_name       = "tfstate"
+    key                  = "azure-import.tfstate"
+    use_azuread_auth     = true
+  }
 }
 
 provider "azurerm" {
