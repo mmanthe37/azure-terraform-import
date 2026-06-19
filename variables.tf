@@ -1,110 +1,63 @@
-###############################################################################
-# variables.tf — Input Variables
-###############################################################################
-
-# =============================================================================
-# Core
-# =============================================================================
-
 variable "subscription_id" {
-  description = "Azure subscription ID"
   type        = string
+  description = "The Azure subscription ID"
 }
 
 variable "tenant_id" {
-  description = "Azure AD tenant ID"
   type        = string
+  description = "The Azure AD tenant ID"
 }
 
-variable "location" {
-  description = "Primary Azure region"
+variable "resource_group_name" {
   type        = string
+  description = "The name of the resource group"
+  default     = "m37-student-subscription"
+}
+
+variable "primary_location" {
+  type        = string
+  description = "Primary Azure region"
   default     = "eastus2"
 }
 
-variable "tags" {
-  description = "Common tags applied to all resources"
-  type        = map(string)
-  default     = {}
+variable "secondary_location" {
+  type        = string
+  description = "Secondary Azure region"
+  default     = "eastus"
 }
 
-# =============================================================================
-# SQL Server
-# =============================================================================
+variable "tertiary_location" {
+  type        = string
+  description = "Tertiary Azure region"
+  default     = "westus3"
+}
 
 variable "sql_admin_login" {
-  description = "SQL Server administrator login name"
   type        = string
-  default     = "sqladmin"
+  description = "SQL Server administrator login"
+  default     = "mmanthe37-server-admin"
 }
 
 variable "sql_admin_password" {
+  type        = string
   description = "SQL Server administrator password"
-  type        = string
   sensitive   = true
-  default     = null # TODO: Set via tfvars or environment variable
 }
 
-variable "sql_minimum_tls_version" {
-  description = "Minimum TLS version for SQL Server"
+variable "cosmos_mongo_admin_login" {
   type        = string
-  default     = "1.2"
+  description = "Cosmos DB for MongoDB vCore administrator login"
+  default     = "cosmosadmin"
 }
 
-# =============================================================================
-# Key Vault
-# =============================================================================
-
-variable "key_vault_sku_name" {
-  description = "SKU name for Key Vault (standard or premium)"
+variable "cosmos_mongo_admin_password" {
   type        = string
-  default     = "standard"
+  description = "Cosmos DB for MongoDB vCore administrator password"
+  sensitive   = true
 }
 
-# =============================================================================
-# Redis Cache
-# =============================================================================
-
-variable "redis_sku_name" {
-  description = "Redis Cache SKU (Basic, Standard, Premium)"
-  type        = string
-  default     = "Basic"
-}
-
-variable "redis_family" {
-  description = "Redis Cache family (C for Basic/Standard, P for Premium)"
-  type        = string
-  default     = "C"
-}
-
-variable "redis_capacity" {
-  description = "Redis Cache size (0-6 for C family, 1-5 for P family)"
-  type        = number
-  default     = 0
-}
-
-# =============================================================================
-# Storage
-# =============================================================================
-
-variable "storage_replication_type_primary" {
-  description = "Replication type for primary storage account"
-  type        = string
-  default     = "LRS"
-}
-
-variable "storage_replication_type_secondary" {
-  description = "Replication type for secondary storage account"
-  type        = string
-  default     = "RAGRS"
-}
-
-# =============================================================================
-# App Service
-# =============================================================================
-
-variable "app_service_sku_b1" {
-  description = "SKU for the B1 App Service Plan"
-  type        = string
-  default     = "B1"
+variable "tags" {
+  type        = map(string)
+  description = "Tags to apply to resources"
+  default     = {}
 }

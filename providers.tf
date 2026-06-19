@@ -1,39 +1,28 @@
-###############################################################################
-# providers.tf — Azure Provider Configuration
-# Subscription: aef65f68-df04-4e66-88a0-c7764d32b686 (Azure for Students)
-###############################################################################
-
 terraform {
-  required_version = ">= 1.5.0"
+  required_version = ">= 1.9, < 2.0"
 
   required_providers {
     azurerm = {
       source  = "hashicorp/azurerm"
       version = "~> 4.0"
     }
+    azapi = {
+      source  = "Azure/azapi"
+      version = "~> 2.4"
+    }
   }
 
-  backend "azurerm" {
-    resource_group_name  = "m37-student-subscription"
-    storage_account_name = "mmanthe37tfstate"
-    container_name       = "tfstate"
-    key                  = "azure-import.tfstate"
-    use_azuread_auth     = true
-  }
+  # backend "azurerm" {
+  #   resource_group_name  = "m37-student-subscription"
+  #   storage_account_name = "mmanthe37tfstate"
+  #   container_name       = "tfstate"
+  #   key                  = "terraform.tfstate"
+  # }
 }
 
 provider "azurerm" {
-  subscription_id     = var.subscription_id
-  tenant_id           = var.tenant_id
-  storage_use_azuread = true
-
-  features {
-    key_vault {
-      purge_soft_delete_on_destroy    = false
-      recover_soft_deleted_key_vaults = true
-    }
-    resource_group {
-      prevent_deletion_if_contains_resources = true
-    }
-  }
+  features {}
+  subscription_id = var.subscription_id
 }
+
+provider "azapi" {}

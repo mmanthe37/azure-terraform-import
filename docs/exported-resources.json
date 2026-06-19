@@ -1,575 +1,13 @@
 [
   {
-    "changedTime": "2025-10-27T06:10:02.384834+00:00",
-    "createdTime": "2025-10-27T05:59:39.499390+00:00",
-    "extendedLocation": null,
-    "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/rg-mmanthe37-1484/providers/Microsoft.CognitiveServices/accounts/ios-vibe-code-app-devel-resource",
-    "identity": {
-      "principalId": "65cb7967-5cca-408e-9e65-40256a07dd5d",
-      "tenantId": "287ac9b9-5d68-49ae-9502-97a2d50dd6bc",
-      "type": "SystemAssigned",
-      "userAssignedIdentities": null
-    },
-    "kind": "AIServices",
-    "location": "eastus2",
-    "managedBy": null,
-    "name": "ios-vibe-code-app-devel-resource",
-    "plan": null,
-    "properties": null,
-    "provisioningState": "Succeeded",
-    "resourceGroup": "rg-mmanthe37-1484",
-    "sku": {
-      "capacity": null,
-      "family": null,
-      "model": null,
-      "name": "S0",
-      "size": null,
-      "tier": null
-    },
-    "systemData": {
-      "createdAt": "2025-10-27T05:59:39.5100948Z",
-      "createdBy": "mmanthe37@live.seminolestate.edu",
-      "createdByType": "User",
-      "lastModifiedAt": "2025-10-27T05:59:39.5100948Z",
-      "lastModifiedBy": "mmanthe37@live.seminolestate.edu",
-      "lastModifiedByType": "User"
-    },
-    "tags": null,
-    "type": "Microsoft.CognitiveServices/accounts",
-    "_avm_module": "avm-res-cognitiveservices-account",
-    "_avm_status": "Available",
-    "_tf_resource": "Azure/avm-res-cognitiveservices-account/azurerm"
-  },
-  {
-    "changedTime": "2025-10-27T06:10:00.623517+00:00",
-    "createdTime": "2025-10-27T06:00:00.372973+00:00",
-    "extendedLocation": null,
-    "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/rg-mmanthe37-1484/providers/Microsoft.CognitiveServices/accounts/ios-vibe-code-app-devel-resource/projects/ios-vibe-code-app-development",
-    "identity": {
-      "principalId": "cde3d85f-9c01-423d-b185-478d9af18801",
-      "tenantId": "287ac9b9-5d68-49ae-9502-97a2d50dd6bc",
-      "type": "SystemAssigned",
-      "userAssignedIdentities": null
-    },
-    "kind": "AIServices",
-    "location": "eastus2",
-    "managedBy": null,
-    "name": "ios-vibe-code-app-devel-resource/ios-vibe-code-app-development",
-    "plan": null,
-    "properties": null,
-    "provisioningState": "Succeeded",
-    "resourceGroup": "rg-mmanthe37-1484",
-    "sku": null,
-    "systemData": {
-      "createdAt": "2025-10-27T06:00:00.3907984Z",
-      "createdBy": "mmanthe37@live.seminolestate.edu",
-      "createdByType": "User",
-      "lastModifiedAt": "2025-10-27T06:00:00.3907984Z",
-      "lastModifiedBy": "mmanthe37@live.seminolestate.edu",
-      "lastModifiedByType": "User"
-    },
-    "tags": null,
-    "type": "Microsoft.CognitiveServices/accounts/projects",
-    "_avm_module": null,
-    "_avm_status": "Skip",
-    "_tf_resource": "Child resource - managed via parent"
-  },
-  {
-    "changedTime": "2025-10-27T08:25:16.523447+00:00",
-    "createdTime": "2025-10-27T08:14:56.539391+00:00",
-    "extendedLocation": null,
-    "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/rg-mmanthe37-6339/providers/Microsoft.CognitiveServices/accounts/mmanthe37-6339-resource",
-    "identity": {
-      "principalId": "30947b81-a862-4f02-9954-3396f2ec4b47",
-      "tenantId": "287ac9b9-5d68-49ae-9502-97a2d50dd6bc",
-      "type": "SystemAssigned",
-      "userAssignedIdentities": null
-    },
-    "kind": "AIServices",
-    "location": "eastus2",
-    "managedBy": null,
-    "name": "mmanthe37-6339-resource",
-    "plan": null,
-    "properties": null,
-    "provisioningState": "Succeeded",
-    "resourceGroup": "rg-mmanthe37-6339",
-    "sku": {
-      "capacity": null,
-      "family": null,
-      "model": null,
-      "name": "S0",
-      "size": null,
-      "tier": null
-    },
-    "systemData": {
-      "createdAt": "2025-10-27T08:14:56.5542157Z",
-      "createdBy": "mmanthe37@live.seminolestate.edu",
-      "createdByType": "User",
-      "lastModifiedAt": "2025-10-27T08:14:56.5542157Z",
-      "lastModifiedBy": "mmanthe37@live.seminolestate.edu",
-      "lastModifiedByType": "User"
-    },
-    "tags": null,
-    "type": "Microsoft.CognitiveServices/accounts",
-    "_avm_module": "avm-res-cognitiveservices-account",
-    "_avm_status": "Available",
-    "_tf_resource": "Azure/avm-res-cognitiveservices-account/azurerm"
-  },
-  {
-    "changedTime": "2025-10-27T08:25:16.900705+00:00",
-    "createdTime": "2025-10-27T08:15:16.664452+00:00",
-    "extendedLocation": null,
-    "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/rg-mmanthe37-6339/providers/Microsoft.CognitiveServices/accounts/mmanthe37-6339-resource/projects/mmanthe37-6339",
-    "identity": {
-      "principalId": "66006fe9-f8bc-4965-a66b-0803dc25c92b",
-      "tenantId": "287ac9b9-5d68-49ae-9502-97a2d50dd6bc",
-      "type": "SystemAssigned",
-      "userAssignedIdentities": null
-    },
-    "kind": "AIServices",
-    "location": "eastus2",
-    "managedBy": null,
-    "name": "mmanthe37-6339-resource/mmanthe37-6339",
-    "plan": null,
-    "properties": null,
-    "provisioningState": "Succeeded",
-    "resourceGroup": "rg-mmanthe37-6339",
-    "sku": null,
-    "systemData": {
-      "createdAt": "2025-10-27T08:15:16.67258Z",
-      "createdBy": "mmanthe37@live.seminolestate.edu",
-      "createdByType": "User",
-      "lastModifiedAt": "2025-10-27T08:15:16.67258Z",
-      "lastModifiedBy": "mmanthe37@live.seminolestate.edu",
-      "lastModifiedByType": "User"
-    },
-    "tags": null,
-    "type": "Microsoft.CognitiveServices/accounts/projects",
-    "_avm_module": null,
-    "_avm_status": "Skip",
-    "_tf_resource": "Child resource - managed via parent"
-  },
-  {
-    "changedTime": "2025-10-27T11:34:57.492106+00:00",
-    "createdTime": "2025-10-27T11:24:21.896246+00:00",
-    "extendedLocation": null,
-    "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/rg-mmanthe37-6339/providers/Microsoft.CognitiveServices/accounts/m37-development-resource",
-    "identity": {
-      "principalId": "d69f5d0c-1b4a-4a51-ab1a-a3760438e7f0",
-      "tenantId": "287ac9b9-5d68-49ae-9502-97a2d50dd6bc",
-      "type": "SystemAssigned",
-      "userAssignedIdentities": null
-    },
-    "kind": "AIServices",
-    "location": "eastus2",
-    "managedBy": null,
-    "name": "m37-development-resource",
-    "plan": null,
-    "properties": null,
-    "provisioningState": "Succeeded",
-    "resourceGroup": "rg-mmanthe37-6339",
-    "sku": {
-      "capacity": null,
-      "family": null,
-      "model": null,
-      "name": "S0",
-      "size": null,
-      "tier": null
-    },
-    "systemData": {
-      "createdAt": "2025-10-27T11:24:21.9035713Z",
-      "createdBy": "mmanthe37@live.seminolestate.edu",
-      "createdByType": "User",
-      "lastModifiedAt": "2025-10-27T11:24:21.9035713Z",
-      "lastModifiedBy": "mmanthe37@live.seminolestate.edu",
-      "lastModifiedByType": "User"
-    },
-    "tags": null,
-    "type": "Microsoft.CognitiveServices/accounts",
-    "_avm_module": "avm-res-cognitiveservices-account",
-    "_avm_status": "Available",
-    "_tf_resource": "Azure/avm-res-cognitiveservices-account/azurerm"
-  },
-  {
-    "changedTime": "2025-10-27T11:35:02.748808+00:00",
-    "createdTime": "2025-10-27T11:25:02.288795+00:00",
-    "extendedLocation": null,
-    "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/rg-mmanthe37-6339/providers/Microsoft.CognitiveServices/accounts/m37-development-resource/projects/m37-development",
-    "identity": {
-      "principalId": "0ab036bb-898f-40ec-9915-bceb3234e0fa",
-      "tenantId": "287ac9b9-5d68-49ae-9502-97a2d50dd6bc",
-      "type": "SystemAssigned",
-      "userAssignedIdentities": null
-    },
-    "kind": "AIServices",
-    "location": "eastus2",
-    "managedBy": null,
-    "name": "m37-development-resource/m37-development",
-    "plan": null,
-    "properties": null,
-    "provisioningState": "Succeeded",
-    "resourceGroup": "rg-mmanthe37-6339",
-    "sku": null,
-    "systemData": {
-      "createdAt": "2025-10-27T11:25:02.3638709Z",
-      "createdBy": "mmanthe37@live.seminolestate.edu",
-      "createdByType": "User",
-      "lastModifiedAt": "2025-10-27T11:25:02.3638709Z",
-      "lastModifiedBy": "mmanthe37@live.seminolestate.edu",
-      "lastModifiedByType": "User"
-    },
-    "tags": null,
-    "type": "Microsoft.CognitiveServices/accounts/projects",
-    "_avm_module": null,
-    "_avm_status": "Skip",
-    "_tf_resource": "Child resource - managed via parent"
-  },
-  {
-    "changedTime": "2026-01-14T00:15:36.394663+00:00",
-    "createdTime": "2026-01-14T00:05:35.639890+00:00",
-    "extendedLocation": null,
-    "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/Mmanthe37-01_2026/providers/Microsoft.ManagedIdentity/userAssignedIdentities/Mmanthe37ResourceGroup",
-    "identity": null,
-    "kind": null,
-    "location": "eastus2",
-    "managedBy": null,
-    "name": "Mmanthe37ResourceGroup",
-    "plan": null,
-    "properties": null,
-    "provisioningState": "Succeeded",
-    "resourceGroup": "Mmanthe37-01_2026",
-    "sku": null,
-    "tags": {},
-    "type": "Microsoft.ManagedIdentity/userAssignedIdentities",
-    "_avm_module": "avm-res-managedidentity-userassignedidentity",
-    "_avm_status": "Available",
-    "_tf_resource": "Azure/avm-res-managedidentity-userassignedidentity/azurerm"
-  },
-  {
-    "changedTime": "2026-01-23T18:25:41.779004+00:00",
-    "createdTime": "2026-01-23T18:15:39.456086+00:00",
-    "extendedLocation": null,
-    "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/NetworkWatcherRG/providers/Microsoft.Network/networkWatchers/NetworkWatcher_eastus2",
-    "identity": null,
-    "kind": null,
-    "location": "eastus2",
-    "managedBy": null,
-    "name": "NetworkWatcher_eastus2",
-    "plan": null,
-    "properties": null,
-    "provisioningState": "Succeeded",
-    "resourceGroup": "NetworkWatcherRG",
-    "sku": null,
-    "tags": null,
-    "type": "Microsoft.Network/networkWatchers",
-    "_avm_module": null,
-    "_avm_status": "Native",
-    "_tf_resource": "azurerm_network_watcher"
-  },
-  {
-    "changedTime": "2026-01-24T23:33:35.044301+00:00",
-    "createdTime": "2026-01-24T23:23:13.497860+00:00",
-    "extendedLocation": null,
-    "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/DefaultResourceGroup-EUS2/providers/Microsoft.OperationalInsights/workspaces/DefaultWorkspace-aef65f68-df04-4e66-88a0-c7764d32b686-EUS2",
-    "identity": null,
-    "kind": null,
-    "location": "eastus2",
-    "managedBy": null,
-    "name": "DefaultWorkspace-aef65f68-df04-4e66-88a0-c7764d32b686-EUS2",
-    "plan": null,
-    "properties": null,
-    "provisioningState": "Succeeded",
-    "resourceGroup": "DefaultResourceGroup-EUS2",
-    "sku": null,
-    "tags": null,
-    "type": "Microsoft.OperationalInsights/workspaces",
-    "_avm_module": "avm-res-operationalinsights-workspace",
-    "_avm_status": "Available",
-    "_tf_resource": "Azure/avm-res-operationalinsights-workspace/azurerm"
-  },
-  {
-    "changedTime": "2026-01-26T03:26:39.474128+00:00",
-    "createdTime": "2026-01-26T03:16:39.435255+00:00",
-    "extendedLocation": null,
-    "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/DefaultResourceGroup-EUS2/providers/Microsoft.OperationsManagement/solutions/SecurityCenterFree(DefaultWorkspace-aef65f68-df04-4e66-88a0-c7764d32b686-EUS2)",
-    "identity": null,
-    "kind": null,
-    "location": "eastus2",
-    "managedBy": null,
-    "name": "SecurityCenterFree(DefaultWorkspace-aef65f68-df04-4e66-88a0-c7764d32b686-EUS2)",
-    "plan": {
-      "name": "SecurityCenterFree(defaultworkspace-aef65f68-df04-4e66-88a0-c7764d32b686-eus2)",
-      "product": "OMSGallery/SecurityCenterFree",
-      "promotionCode": "",
-      "publisher": "Microsoft",
-      "version": null
-    },
-    "properties": null,
-    "provisioningState": "Succeeded",
-    "resourceGroup": "DefaultResourceGroup-EUS2",
-    "sku": null,
-    "tags": {},
-    "type": "Microsoft.OperationsManagement/solutions",
-    "_avm_module": null,
-    "_avm_status": "Native",
-    "_tf_resource": "azurerm_log_analytics_solution"
-  },
-  {
-    "changedTime": "2026-01-26T03:55:20.204259+00:00",
-    "createdTime": "2026-01-26T03:31:51.276366+00:00",
-    "extendedLocation": null,
-    "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/mmanthe37-server-RG/providers/Microsoft.DataFactory/factories/mmanthe37-server-DF",
-    "identity": {
-      "principalId": "39e7e482-f408-4d92-9f6e-f46926499af5",
-      "tenantId": "287ac9b9-5d68-49ae-9502-97a2d50dd6bc",
-      "type": "SystemAssigned",
-      "userAssignedIdentities": null
-    },
-    "kind": null,
-    "location": "eastus2",
-    "managedBy": null,
-    "name": "mmanthe37-server-DF",
-    "plan": null,
-    "properties": null,
-    "provisioningState": "Succeeded",
-    "resourceGroup": "mmanthe37-server-RG",
-    "sku": null,
-    "tags": {},
-    "type": "Microsoft.DataFactory/factories",
-    "_avm_module": "avm-res-datafactory-factory",
-    "_avm_status": "Available",
-    "_tf_resource": "Azure/avm-res-datafactory-factory/azurerm"
-  },
-  {
-    "changedTime": "2026-01-26T18:54:38.231206+00:00",
-    "createdTime": "2026-01-26T18:44:38.033007+00:00",
-    "extendedLocation": null,
-    "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37azurevisualstudiofunc/providers/Microsoft.ManagedIdentity/userAssignedIdentities/m37azurevisualstudiofunc-identities-82b550",
-    "identity": null,
-    "kind": null,
-    "location": "eastus2",
-    "managedBy": null,
-    "name": "m37azurevisualstudiofunc-identities-82b550",
-    "plan": null,
-    "properties": null,
-    "provisioningState": "Succeeded",
-    "resourceGroup": "m37azurevisualstudiofunc",
-    "sku": null,
-    "tags": {},
-    "type": "Microsoft.ManagedIdentity/userAssignedIdentities",
-    "_avm_module": "avm-res-managedidentity-userassignedidentity",
-    "_avm_status": "Available",
-    "_tf_resource": "Azure/avm-res-managedidentity-userassignedidentity/azurerm"
-  },
-  {
-    "changedTime": "2026-01-26T18:54:43.474497+00:00",
-    "createdTime": "2026-01-26T18:44:43.066871+00:00",
-    "extendedLocation": null,
-    "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37azurevisualstudiofunc/providers/Microsoft.Web/serverFarms/FLEX-m37-azure-visual-studio-function-app-cdf0",
-    "identity": null,
-    "kind": "functionapp",
-    "location": "eastus2",
-    "managedBy": null,
-    "name": "FLEX-m37-azure-visual-studio-function-app-cdf0",
-    "plan": null,
-    "properties": null,
-    "provisioningState": "Succeeded",
-    "resourceGroup": "m37azurevisualstudiofunc",
-    "sku": {
-      "capacity": 0,
-      "family": "FC",
-      "model": null,
-      "name": "FC1",
-      "size": "FC1",
-      "tier": "FlexConsumption"
-    },
-    "tags": null,
-    "type": "Microsoft.Web/serverFarms",
-    "_avm_module": "avm-res-web-serverfarm",
-    "_avm_status": "Available",
-    "_tf_resource": "Azure/avm-res-web-serverfarm/azurerm"
-  },
-  {
-    "changedTime": "2026-01-26T18:55:09.955704+00:00",
-    "createdTime": "2026-01-26T18:44:48.711321+00:00",
-    "extendedLocation": null,
-    "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37azurevisualstudiofunc/providers/Microsoft.Storage/storageAccounts/m37azurevisualstudiofunc",
-    "identity": null,
-    "kind": "Storage",
-    "location": "eastus2",
-    "managedBy": null,
-    "name": "m37azurevisualstudiofunc",
-    "plan": null,
-    "properties": null,
-    "provisioningState": "Succeeded",
-    "resourceGroup": "m37azurevisualstudiofunc",
-    "sku": {
-      "capacity": null,
-      "family": null,
-      "model": null,
-      "name": "Standard_LRS",
-      "size": null,
-      "tier": "Standard"
-    },
-    "tags": {},
-    "type": "Microsoft.Storage/storageAccounts",
-    "_avm_module": "avm-res-storage-storageaccount",
-    "_avm_status": "Available",
-    "_tf_resource": "Azure/avm-res-storage-storageaccount/azurerm"
-  },
-  {
-    "changedTime": "2026-01-26T18:55:13.567749+00:00",
-    "createdTime": "2026-01-26T18:45:13.485111+00:00",
-    "extendedLocation": null,
-    "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37azurevisualstudiofunc/providers/Microsoft.Insights/components/m37azurevisualstudiofunc",
-    "identity": null,
-    "kind": "web",
-    "location": "eastus2",
-    "managedBy": null,
-    "name": "m37azurevisualstudiofunc",
-    "plan": null,
-    "properties": null,
-    "provisioningState": "Succeeded",
-    "resourceGroup": "m37azurevisualstudiofunc",
-    "sku": null,
-    "tags": {},
-    "type": "Microsoft.Insights/components",
-    "_avm_module": null,
-    "_avm_status": "Native",
-    "_tf_resource": "azurerm_application_insights"
-  },
-  {
-    "changedTime": "2026-01-26T18:55:19.457866+00:00",
-    "createdTime": "2026-01-26T18:45:18.899303+00:00",
-    "extendedLocation": null,
-    "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37azurevisualstudiofunc/providers/Microsoft.Web/sites/m37-azure-visual-studio-function-app",
-    "identity": {
-      "principalId": null,
-      "tenantId": null,
-      "type": "UserAssigned",
-      "userAssignedIdentities": {
-        "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourcegroups/m37azurevisualstudiofunc/providers/Microsoft.ManagedIdentity/userAssignedIdentities/m37azurevisualstudiofunc-identities-82b550": {
-          "clientId": "2c9bcad0-b627-4555-9792-187fed667855",
-          "principalId": "6abca456-64b6-4d06-9cf2-1832a59c4456"
-        }
-      }
-    },
-    "kind": "functionapp,linux",
-    "location": "eastus2",
-    "managedBy": null,
-    "name": "m37-azure-visual-studio-function-app",
-    "plan": null,
-    "properties": null,
-    "provisioningState": "Succeeded",
-    "resourceGroup": "m37azurevisualstudiofunc",
-    "sku": null,
-    "tags": null,
-    "type": "Microsoft.Web/sites",
-    "_avm_module": "avm-res-web-site",
-    "_avm_status": "Available",
-    "_tf_resource": "Azure/avm-res-web-site/azurerm"
-  },
-  {
-    "changedTime": "2026-01-26T19:05:17.563376+00:00",
-    "createdTime": "2026-01-26T18:55:15.297079+00:00",
-    "extendedLocation": null,
-    "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37azurevisualstudiofunc/providers/microsoft.alertsmanagement/smartDetectorAlertRules/Failure Anomalies - m37azurevisualstudiofunc",
-    "identity": null,
-    "kind": null,
-    "location": "global",
-    "managedBy": null,
-    "name": "Failure Anomalies - m37azurevisualstudiofunc",
-    "plan": null,
-    "properties": null,
-    "provisioningState": "Succeeded",
-    "resourceGroup": "m37azurevisualstudiofunc",
-    "sku": null,
-    "tags": {},
-    "type": "microsoft.alertsmanagement/smartDetectorAlertRules",
-    "_avm_module": null,
-    "_avm_status": "Native",
-    "_tf_resource": "azurerm_monitor_smart_detector_alert_rule"
-  },
-  {
-    "changedTime": "2026-02-22T19:41:49.260759+00:00",
-    "createdTime": "2026-02-22T19:16:03.234777+00:00",
-    "extendedLocation": null,
-    "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/mmanthe37-server-RG/providers/Microsoft.Kusto/clusters/m37dev",
-    "identity": {
-      "principalId": "a18002dd-97b5-47d5-99d8-9d9d9c5c80af",
-      "tenantId": "287ac9b9-5d68-49ae-9502-97a2d50dd6bc",
-      "type": "SystemAssigned",
-      "userAssignedIdentities": null
-    },
-    "kind": null,
-    "location": "eastus2",
-    "managedBy": null,
-    "name": "m37dev",
-    "plan": null,
-    "properties": null,
-    "provisioningState": "Succeeded",
-    "resourceGroup": "mmanthe37-server-RG",
-    "sku": {
-      "capacity": 2,
-      "family": null,
-      "model": null,
-      "name": "Standard_E2a_v4",
-      "size": null,
-      "tier": "Standard"
-    },
-    "tags": {},
-    "type": "Microsoft.Kusto/clusters",
-    "zones": [
-      "1",
-      "3",
-      "2"
-    ],
-    "_avm_module": "avm-res-kusto-cluster",
-    "_avm_status": "Available",
-    "_tf_resource": "Azure/avm-res-kusto-cluster/azurerm"
-  },
-  {
-    "changedTime": "2026-03-13T07:45:56.707615+00:00",
-    "createdTime": "2026-03-13T07:35:56.274340+00:00",
-    "extendedLocation": null,
-    "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/IOTC/providers/Microsoft.IoTCentral/IoTApps/m37",
-    "identity": {
-      "principalId": null,
-      "tenantId": null,
-      "type": "None",
-      "userAssignedIdentities": null
-    },
-    "kind": null,
-    "location": "eastus2",
-    "managedBy": null,
-    "name": "m37",
-    "plan": null,
-    "properties": null,
-    "provisioningState": "Succeeded",
-    "resourceGroup": "IOTC",
-    "sku": {
-      "capacity": null,
-      "family": null,
-      "model": null,
-      "name": "ST2",
-      "size": null,
-      "tier": null
-    },
-    "tags": {},
-    "type": "Microsoft.IoTCentral/IoTApps",
-    "_avm_module": null,
-    "_avm_status": "Native",
-    "_tf_resource": "azurerm_iotcentral_application"
-  },
-  {
-    "changedTime": "2025-10-27T12:57:21.768762+00:00",
+    "changedTime": "2026-03-13T12:45:06.896896+00:00",
     "createdTime": "2025-10-27T12:45:27.328907+00:00",
     "extendedLocation": null,
     "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.IoTCentral/IoTApps/m37-divider",
     "identity": {
-      "principalId": "73f5f7e6-4c29-45fd-847f-3082b50f8522",
-      "tenantId": "287ac9b9-5d68-49ae-9502-97a2d50dd6bc",
-      "type": "SystemAssigned",
+      "principalId": null,
+      "tenantId": null,
+      "type": "None",
       "userAssignedIdentities": null
     },
     "kind": null,
@@ -588,56 +26,15 @@
       "size": null,
       "tier": null
     },
-    "tags": {},
-    "type": "Microsoft.IoTCentral/IoTApps",
-    "_avm_module": null,
-    "_avm_status": "Native",
-    "_tf_resource": "azurerm_iotcentral_application"
+    "tags": {
+      "environment": "student",
+      "managed_by": "terraform",
+      "project": "azure-import"
+    },
+    "type": "Microsoft.IoTCentral/IoTApps"
   },
   {
-    "changedTime": "2026-01-26T05:26:59.142590+00:00",
-    "createdTime": "2026-01-13T22:46:32.422239+00:00",
-    "extendedLocation": null,
-    "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/azureapp-auto-alerts-bccd64-mmanthe37_live_seminolestate_edu/providers/Microsoft.Insights/actiongroups/azureapp-auto",
-    "identity": null,
-    "kind": null,
-    "location": "global",
-    "managedBy": null,
-    "name": "azureapp-auto",
-    "plan": null,
-    "properties": null,
-    "provisioningState": "Succeeded",
-    "resourceGroup": "azureapp-auto-alerts-bccd64-mmanthe37_live_seminolestate_edu",
-    "sku": null,
-    "tags": null,
-    "type": "Microsoft.Insights/actiongroups",
-    "_avm_module": null,
-    "_avm_status": "Native",
-    "_tf_resource": "azurerm_monitor_action_group"
-  },
-  {
-    "changedTime": "2026-01-13T22:56:35.018731+00:00",
-    "createdTime": "2026-01-13T22:46:33.206581+00:00",
-    "extendedLocation": null,
-    "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/azureapp-auto-alerts-bccd64-mmanthe37_live_seminolestate_edu/providers/Microsoft.Insights/activityLogAlerts/Service Health issue in 'Azure for Students'",
-    "identity": null,
-    "kind": null,
-    "location": "global",
-    "managedBy": null,
-    "name": "Service Health issue in 'Azure for Students'",
-    "plan": null,
-    "properties": null,
-    "provisioningState": "Succeeded",
-    "resourceGroup": "azureapp-auto-alerts-bccd64-mmanthe37_live_seminolestate_edu",
-    "sku": null,
-    "tags": null,
-    "type": "Microsoft.Insights/activityLogAlerts",
-    "_avm_module": null,
-    "_avm_status": "Native",
-    "_tf_resource": "azurerm_monitor_activity_log_alert"
-  },
-  {
-    "changedTime": "2026-01-23T18:15:37.590944+00:00",
+    "changedTime": "2026-03-13T12:45:13.521379+00:00",
     "createdTime": "2026-01-23T18:15:33.025926+00:00",
     "extendedLocation": null,
     "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.Network/virtualNetworks/m37-virtual-network",
@@ -652,16 +49,14 @@
     "resourceGroup": "m37-student-subscription",
     "sku": null,
     "tags": {
-      "Aifoundry": "Openai",
-      "ms-resource-usage": "azure-cloud-shell"
+      "environment": "student",
+      "managed_by": "terraform",
+      "project": "azure-import"
     },
-    "type": "Microsoft.Network/virtualNetworks",
-    "_avm_module": "avm-res-network-virtualnetwork",
-    "_avm_status": "Available",
-    "_tf_resource": "Azure/avm-res-network-virtualnetwork/azurerm"
+    "type": "Microsoft.Network/virtualNetworks"
   },
   {
-    "changedTime": "2026-01-23T18:25:59.819936+00:00",
+    "changedTime": "2026-03-13T12:45:05.092202+00:00",
     "createdTime": "2026-01-23T18:15:39.888157+00:00",
     "extendedLocation": null,
     "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.Storage/storageAccounts/mmanthe37",
@@ -683,16 +78,14 @@
       "tier": "Standard"
     },
     "tags": {
-      "Aifoundry": "Openai",
-      "ms-resource-usage": "azure-cloud-shell"
+      "environment": "student",
+      "managed_by": "terraform",
+      "project": "azure-import"
     },
-    "type": "Microsoft.Storage/storageAccounts",
-    "_avm_module": "avm-res-storage-storageaccount",
-    "_avm_status": "Available",
-    "_tf_resource": "Azure/avm-res-storage-storageaccount/azurerm"
+    "type": "Microsoft.Storage/storageAccounts"
   },
   {
-    "changedTime": "2026-01-24T00:56:21.381338+00:00",
+    "changedTime": "2026-03-13T12:44:52.963998+00:00",
     "createdTime": "2026-01-24T00:46:03.251123+00:00",
     "extendedLocation": null,
     "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.PowerBIDedicated/capacities/powerblembedded37",
@@ -713,14 +106,15 @@
       "size": null,
       "tier": "PBIE_Azure"
     },
-    "tags": {},
-    "type": "Microsoft.PowerBIDedicated/capacities",
-    "_avm_module": null,
-    "_avm_status": "Native",
-    "_tf_resource": "azurerm_powerbi_embedded"
+    "tags": {
+      "environment": "student",
+      "managed_by": "terraform",
+      "project": "azure-import"
+    },
+    "type": "Microsoft.PowerBIDedicated/capacities"
   },
   {
-    "changedTime": "2026-01-24T01:00:34.871077+00:00",
+    "changedTime": "2026-03-13T12:44:54.667104+00:00",
     "createdTime": "2026-01-24T00:50:33.505090+00:00",
     "extendedLocation": null,
     "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.Web/connections/arm",
@@ -735,13 +129,10 @@
     "resourceGroup": "m37-student-subscription",
     "sku": null,
     "tags": null,
-    "type": "Microsoft.Web/connections",
-    "_avm_module": null,
-    "_avm_status": "Native",
-    "_tf_resource": "azurerm_api_connection"
+    "type": "Microsoft.Web/connections"
   },
   {
-    "changedTime": "2026-01-24T01:00:58.131269+00:00",
+    "changedTime": "2026-03-13T12:44:54.744880+00:00",
     "createdTime": "2026-01-24T00:50:57.943254+00:00",
     "extendedLocation": null,
     "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.Web/connections/office365",
@@ -756,13 +147,10 @@
     "resourceGroup": "m37-student-subscription",
     "sku": null,
     "tags": null,
-    "type": "Microsoft.Web/connections",
-    "_avm_module": null,
-    "_avm_status": "Native",
-    "_tf_resource": "azurerm_api_connection"
+    "type": "Microsoft.Web/connections"
   },
   {
-    "changedTime": "2026-01-24T02:05:56.537012+00:00",
+    "changedTime": "2026-03-13T12:46:39.589683+00:00",
     "createdTime": "2026-01-24T00:52:12.547661+00:00",
     "extendedLocation": null,
     "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.Logic/workflows/id-governance",
@@ -782,13 +170,10 @@
     "resourceGroup": "m37-student-subscription",
     "sku": null,
     "tags": null,
-    "type": "Microsoft.Logic/workflows",
-    "_avm_module": null,
-    "_avm_status": "Native",
-    "_tf_resource": "azurerm_logic_app_workflow"
+    "type": "Microsoft.Logic/workflows"
   },
   {
-    "changedTime": "2026-01-24T01:41:35.030692+00:00",
+    "changedTime": "2026-03-13T12:45:44.304868+00:00",
     "createdTime": "2026-01-24T01:31:03.740902+00:00",
     "extendedLocation": null,
     "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.Network/privateDnsZones/privatelink.database.windows.net",
@@ -802,14 +187,15 @@
     "provisioningState": "Succeeded",
     "resourceGroup": "m37-student-subscription",
     "sku": null,
-    "tags": null,
-    "type": "Microsoft.Network/privateDnsZones",
-    "_avm_module": "avm-res-network-privatednszone",
-    "_avm_status": "Available",
-    "_tf_resource": "Azure/avm-res-network-privatednszone/azurerm"
+    "tags": {
+      "environment": "student",
+      "managed_by": "terraform",
+      "project": "azure-import"
+    },
+    "type": "Microsoft.Network/privateDnsZones"
   },
   {
-    "changedTime": "2026-01-24T01:41:35.131757+00:00",
+    "changedTime": "2026-03-13T12:45:44.398627+00:00",
     "createdTime": "2026-01-24T01:31:03.745281+00:00",
     "extendedLocation": null,
     "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.Network/privateDnsZones/privatelink.redis.cache.windows.net",
@@ -823,14 +209,15 @@
     "provisioningState": "Succeeded",
     "resourceGroup": "m37-student-subscription",
     "sku": null,
-    "tags": null,
-    "type": "Microsoft.Network/privateDnsZones",
-    "_avm_module": "avm-res-network-privatednszone",
-    "_avm_status": "Available",
-    "_tf_resource": "Azure/avm-res-network-privatednszone/azurerm"
+    "tags": {
+      "environment": "student",
+      "managed_by": "terraform",
+      "project": "azure-import"
+    },
+    "type": "Microsoft.Network/privateDnsZones"
   },
   {
-    "changedTime": "2026-01-24T01:41:06.092248+00:00",
+    "changedTime": "2026-03-13T12:45:14.246919+00:00",
     "createdTime": "2026-01-24T01:31:03.753708+00:00",
     "extendedLocation": null,
     "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.Network/virtualNetworks/mmanthe37Vnet",
@@ -844,14 +231,15 @@
     "provisioningState": "Succeeded",
     "resourceGroup": "m37-student-subscription",
     "sku": null,
-    "tags": null,
-    "type": "Microsoft.Network/virtualNetworks",
-    "_avm_module": "avm-res-network-virtualnetwork",
-    "_avm_status": "Available",
-    "_tf_resource": "Azure/avm-res-network-virtualnetwork/azurerm"
+    "tags": {
+      "environment": "student",
+      "managed_by": "terraform",
+      "project": "azure-import"
+    },
+    "type": "Microsoft.Network/virtualNetworks"
   },
   {
-    "changedTime": "2026-01-24T01:42:07.108646+00:00",
+    "changedTime": "2026-03-13T13:02:39.305996+00:00",
     "createdTime": "2026-01-24T01:31:35.445450+00:00",
     "extendedLocation": null,
     "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.Network/privateDnsZones/privatelink.redis.cache.windows.net/virtualNetworkLinks/privatelink.redis.cache.windows.net-applink",
@@ -866,13 +254,10 @@
     "resourceGroup": "m37-student-subscription",
     "sku": null,
     "tags": null,
-    "type": "Microsoft.Network/privateDnsZones/virtualNetworkLinks",
-    "_avm_module": null,
-    "_avm_status": "Child",
-    "_tf_resource": "Child of avm-res-network-privatednszone"
+    "type": "Microsoft.Network/privateDnsZones/virtualNetworkLinks"
   },
   {
-    "changedTime": "2026-01-24T01:42:06.795154+00:00",
+    "changedTime": "2026-03-13T13:02:39.315685+00:00",
     "createdTime": "2026-01-24T01:31:35.553464+00:00",
     "extendedLocation": null,
     "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.Network/privateDnsZones/privatelink.database.windows.net/virtualNetworkLinks/privatelink.database.windows.net-dblink",
@@ -887,13 +272,10 @@
     "resourceGroup": "m37-student-subscription",
     "sku": null,
     "tags": null,
-    "type": "Microsoft.Network/privateDnsZones/virtualNetworkLinks",
-    "_avm_module": null,
-    "_avm_status": "Child",
-    "_tf_resource": "Child of avm-res-network-privatednszone"
+    "type": "Microsoft.Network/privateDnsZones/virtualNetworkLinks"
   },
   {
-    "changedTime": "2026-01-24T01:43:18.717776+00:00",
+    "changedTime": "2026-03-13T12:44:57.902998+00:00",
     "createdTime": "2026-01-24T01:32:11.235324+00:00",
     "extendedLocation": null,
     "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.Sql/servers/mmanthe37-server",
@@ -908,16 +290,14 @@
     "resourceGroup": "m37-student-subscription",
     "sku": null,
     "tags": {
-      "Aifoundry": "Openai",
-      "ms-resource-usage": "azure-cloud-shell"
+      "environment": "student",
+      "managed_by": "terraform",
+      "project": "azure-import"
     },
-    "type": "Microsoft.Sql/servers",
-    "_avm_module": "avm-res-sql-server",
-    "_avm_status": "Available",
-    "_tf_resource": "Azure/avm-res-sql-server/azurerm"
+    "type": "Microsoft.Sql/servers"
   },
   {
-    "changedTime": "2026-01-24T02:02:59.871340+00:00",
+    "changedTime": "2026-03-13T12:55:08.460938+00:00",
     "createdTime": "2026-01-24T01:32:11.250353+00:00",
     "extendedLocation": null,
     "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.Cache/Redis/mmanthe37-cache",
@@ -931,14 +311,15 @@
     "provisioningState": "Succeeded",
     "resourceGroup": "m37-student-subscription",
     "sku": null,
-    "tags": {},
-    "type": "Microsoft.Cache/Redis",
-    "_avm_module": "avm-res-cache-redis",
-    "_avm_status": "Available",
-    "_tf_resource": "Azure/avm-res-cache-redis/azurerm"
+    "tags": {
+      "environment": "student",
+      "managed_by": "terraform",
+      "project": "azure-import"
+    },
+    "type": "Microsoft.Cache/Redis"
   },
   {
-    "changedTime": "2026-01-24T01:42:12.088073+00:00",
+    "changedTime": "2026-03-13T13:06:00.108636+00:00",
     "createdTime": "2026-01-24T01:32:13.598130+00:00",
     "extendedLocation": null,
     "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.Web/serverFarms/ASP-m37studentsubscription-b653",
@@ -960,16 +341,14 @@
       "tier": "Basic"
     },
     "tags": {
-      "Aifoundry": "Openai",
-      "ms-resource-usage": "azure-cloud-shell"
+      "environment": "student",
+      "managed_by": "terraform",
+      "project": "azure-import"
     },
-    "type": "Microsoft.Web/serverFarms",
-    "_avm_module": "avm-res-web-serverfarm",
-    "_avm_status": "Available",
-    "_tf_resource": "Azure/avm-res-web-serverfarm/azurerm"
+    "type": "Microsoft.Web/serverFarms"
   },
   {
-    "changedTime": "2026-01-24T01:42:19.644807+00:00",
+    "changedTime": "2026-03-13T13:06:16.069847+00:00",
     "createdTime": "2026-01-24T01:32:19.330481+00:00",
     "extendedLocation": null,
     "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.Web/sites/mmanthe37",
@@ -984,13 +363,11 @@
     "resourceGroup": "m37-student-subscription",
     "sku": null,
     "tags": {
-      "Aifoundry": "Openai",
-      "ms-resource-usage": "azure-cloud-shell"
+      "environment": "student",
+      "managed_by": "terraform",
+      "project": "azure-import"
     },
-    "type": "Microsoft.Web/sites",
-    "_avm_module": "avm-res-web-site",
-    "_avm_status": "Available",
-    "_tf_resource": "Azure/avm-res-web-site/azurerm"
+    "type": "Microsoft.Web/sites"
   },
   {
     "changedTime": "2026-02-13T21:42:26.769013+00:00",
@@ -1015,13 +392,10 @@
       "tier": "System"
     },
     "tags": null,
-    "type": "Microsoft.Sql/servers/databases",
-    "_avm_module": null,
-    "_avm_status": "Child",
-    "_tf_resource": "Child of avm-res-sql-server"
+    "type": "Microsoft.Sql/servers/databases"
   },
   {
-    "changedTime": "2026-03-09T05:21:29.015137+00:00",
+    "changedTime": "2026-03-16T05:21:10.469972+00:00",
     "createdTime": "2026-01-24T01:33:20.790303+00:00",
     "extendedLocation": null,
     "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.Sql/servers/mmanthe37-server/databases/mmanthe37-database",
@@ -1042,17 +416,11 @@
       "size": null,
       "tier": "GeneralPurpose"
     },
-    "tags": {
-      "Aifoundry": "Openai",
-      "ms-resource-usage": "azure-cloud-shell"
-    },
-    "type": "Microsoft.Sql/servers/databases",
-    "_avm_module": null,
-    "_avm_status": "Child",
-    "_tf_resource": "Child of avm-res-sql-server"
+    "tags": {},
+    "type": "Microsoft.Sql/servers/databases"
   },
   {
-    "changedTime": "2026-01-24T01:34:25.298061+00:00",
+    "changedTime": "2026-03-13T13:10:33.188495+00:00",
     "createdTime": "2026-01-24T01:33:21.802925+00:00",
     "extendedLocation": null,
     "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.Network/privateEndpoints/mmanthe37DbEndpoint",
@@ -1066,11 +434,12 @@
     "provisioningState": "Succeeded",
     "resourceGroup": "m37-student-subscription",
     "sku": null,
-    "tags": null,
-    "type": "Microsoft.Network/privateEndpoints",
-    "_avm_module": "avm-res-network-privateendpoint",
-    "_avm_status": "Available",
-    "_tf_resource": "Azure/avm-res-network-privateendpoint/azurerm"
+    "tags": {
+      "environment": "student",
+      "managed_by": "terraform",
+      "project": "azure-import"
+    },
+    "type": "Microsoft.Network/privateEndpoints"
   },
   {
     "changedTime": "2026-01-24T01:43:32.826856+00:00",
@@ -1088,13 +457,10 @@
     "resourceGroup": "m37-student-subscription",
     "sku": null,
     "tags": null,
-    "type": "Microsoft.Network/networkInterfaces",
-    "_avm_module": null,
-    "_avm_status": "Native",
-    "_tf_resource": "azurerm_network_interface"
+    "type": "Microsoft.Network/networkInterfaces"
   },
   {
-    "changedTime": "2026-01-24T01:53:18.367780+00:00",
+    "changedTime": "2026-03-13T13:10:45.261420+00:00",
     "createdTime": "2026-01-24T01:52:47.108085+00:00",
     "extendedLocation": null,
     "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.Network/privateEndpoints/mmanthe37-cache-privateEndpoint",
@@ -1108,11 +474,12 @@
     "provisioningState": "Succeeded",
     "resourceGroup": "m37-student-subscription",
     "sku": null,
-    "tags": null,
-    "type": "Microsoft.Network/privateEndpoints",
-    "_avm_module": "avm-res-network-privateendpoint",
-    "_avm_status": "Available",
-    "_tf_resource": "Azure/avm-res-network-privateendpoint/azurerm"
+    "tags": {
+      "environment": "student",
+      "managed_by": "terraform",
+      "project": "azure-import"
+    },
+    "type": "Microsoft.Network/privateEndpoints"
   },
   {
     "changedTime": "2026-01-24T02:02:58.039227+00:00",
@@ -1130,13 +497,10 @@
     "resourceGroup": "m37-student-subscription",
     "sku": null,
     "tags": null,
-    "type": "Microsoft.Network/networkInterfaces",
-    "_avm_module": null,
-    "_avm_status": "Native",
-    "_tf_resource": "azurerm_network_interface"
+    "type": "Microsoft.Network/networkInterfaces"
   },
   {
-    "changedTime": "2026-01-24T02:46:53.265078+00:00",
+    "changedTime": "2026-03-13T12:49:04.518475+00:00",
     "createdTime": "2026-01-24T02:36:52.625899+00:00",
     "extendedLocation": null,
     "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.Logic/workflows/cost",
@@ -1151,13 +515,10 @@
     "resourceGroup": "m37-student-subscription",
     "sku": null,
     "tags": null,
-    "type": "Microsoft.Logic/workflows",
-    "_avm_module": null,
-    "_avm_status": "Native",
-    "_tf_resource": "azurerm_logic_app_workflow"
+    "type": "Microsoft.Logic/workflows"
   },
   {
-    "changedTime": "2026-01-24T05:24:17.712512+00:00",
+    "changedTime": "2026-03-13T12:44:55.944328+00:00",
     "createdTime": "2026-01-24T05:14:16.301859+00:00",
     "extendedLocation": null,
     "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.ManagedIdentity/userAssignedIdentities/mmanthe37-managed-id",
@@ -1171,14 +532,15 @@
     "provisioningState": "Succeeded",
     "resourceGroup": "m37-student-subscription",
     "sku": null,
-    "tags": {},
-    "type": "Microsoft.ManagedIdentity/userAssignedIdentities",
-    "_avm_module": "avm-res-managedidentity-userassignedidentity",
-    "_avm_status": "Available",
-    "_tf_resource": "Azure/avm-res-managedidentity-userassignedidentity/azurerm"
+    "tags": {
+      "environment": "student",
+      "managed_by": "terraform",
+      "project": "azure-import"
+    },
+    "type": "Microsoft.ManagedIdentity/userAssignedIdentities"
   },
   {
-    "changedTime": "2026-01-24T23:33:10.217469+00:00",
+    "changedTime": "2026-03-13T13:32:45.075814+00:00",
     "createdTime": "2026-01-24T23:23:09.633679+00:00",
     "extendedLocation": null,
     "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.Web/serverFarms/ASP-m37studentsubscription-97d9",
@@ -1200,16 +562,14 @@
       "tier": "FlexConsumption"
     },
     "tags": {
-      "Aifoundry": "Openai",
-      "ms-resource-usage": "azure-cloud-shell"
+      "environment": "student",
+      "managed_by": "terraform",
+      "project": "azure-import"
     },
-    "type": "Microsoft.Web/serverFarms",
-    "_avm_module": "avm-res-web-serverfarm",
-    "_avm_status": "Available",
-    "_tf_resource": "Azure/avm-res-web-serverfarm/azurerm"
+    "type": "Microsoft.Web/serverFarms"
   },
   {
-    "changedTime": "2026-01-24T23:33:27.127534+00:00",
+    "changedTime": "2026-03-13T13:02:22.419519+00:00",
     "createdTime": "2026-01-24T23:23:09.647732+00:00",
     "extendedLocation": null,
     "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.CognitiveServices/accounts/M37-function-app-openai-b80b",
@@ -1234,18 +594,19 @@
       "createdAt": "2026-01-24T23:23:09.6662698Z",
       "createdBy": "mmanthe37@live.seminolestate.edu",
       "createdByType": "User",
-      "lastModifiedAt": "2026-01-24T23:23:09.6662698Z",
+      "lastModifiedAt": "2026-03-13T12:52:06.3191069Z",
       "lastModifiedBy": "mmanthe37@live.seminolestate.edu",
       "lastModifiedByType": "User"
     },
-    "tags": null,
-    "type": "Microsoft.CognitiveServices/accounts",
-    "_avm_module": "avm-res-cognitiveservices-account",
-    "_avm_status": "Available",
-    "_tf_resource": "Azure/avm-res-cognitiveservices-account/azurerm"
+    "tags": {
+      "environment": "student",
+      "managed_by": "terraform",
+      "project": "azure-import"
+    },
+    "type": "Microsoft.CognitiveServices/accounts"
   },
   {
-    "changedTime": "2026-01-24T23:33:29.060283+00:00",
+    "changedTime": "2026-03-13T12:45:08.483685+00:00",
     "createdTime": "2026-01-24T23:23:09.657301+00:00",
     "extendedLocation": null,
     "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.Storage/storageAccounts/m37studentsubscriptbf7c",
@@ -1267,13 +628,11 @@
       "tier": "Standard"
     },
     "tags": {
-      "Aifoundry": "Openai",
-      "ms-resource-usage": "azure-cloud-shell"
+      "environment": "student",
+      "managed_by": "terraform",
+      "project": "azure-import"
     },
-    "type": "Microsoft.Storage/storageAccounts",
-    "_avm_module": "avm-res-storage-storageaccount",
-    "_avm_status": "Available",
-    "_tf_resource": "Azure/avm-res-storage-storageaccount/azurerm"
+    "type": "Microsoft.Storage/storageAccounts"
   },
   {
     "changedTime": "2026-01-24T23:42:06.316265+00:00",
@@ -1299,13 +658,10 @@
       "lastModifiedByType": "User"
     },
     "tags": {},
-    "type": "Microsoft.DocumentDb/mongoClusters",
-    "_avm_module": null,
-    "_avm_status": "Native",
-    "_tf_resource": "azurerm_cosmosdb_mongo_cluster"
+    "type": "Microsoft.DocumentDb/mongoClusters"
   },
   {
-    "changedTime": "2026-01-24T23:33:37.145832+00:00",
+    "changedTime": "2026-03-13T12:45:32.119046+00:00",
     "createdTime": "2026-01-24T23:23:36.706053+00:00",
     "extendedLocation": null,
     "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/microsoft.insights/components/M37-function-app",
@@ -1320,25 +676,18 @@
     "resourceGroup": "m37-student-subscription",
     "sku": null,
     "tags": {
-      "Aifoundry": "Openai",
-      "ms-resource-usage": "azure-cloud-shell"
+      "environment": "student",
+      "managed_by": "terraform",
+      "project": "azure-import"
     },
-    "type": "microsoft.insights/components",
-    "_avm_module": null,
-    "_avm_status": "Native",
-    "_tf_resource": "azurerm_application_insights"
+    "type": "microsoft.insights/components"
   },
   {
-    "changedTime": "2026-01-25T00:17:14.944982+00:00",
+    "changedTime": "2026-03-13T12:46:10.907348+00:00",
     "createdTime": "2026-01-24T23:32:10.938786+00:00",
     "extendedLocation": null,
     "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.Web/sites/M37-function-app",
-    "identity": {
-      "principalId": "b44fe55a-9b3f-4ccd-aebe-fce192ff25b0",
-      "tenantId": "287ac9b9-5d68-49ae-9502-97a2d50dd6bc",
-      "type": "SystemAssigned",
-      "userAssignedIdentities": null
-    },
+    "identity": null,
     "kind": "functionapp,linux",
     "location": "eastus2",
     "managedBy": null,
@@ -1349,14 +698,11 @@
     "resourceGroup": "m37-student-subscription",
     "sku": null,
     "tags": {
-      "Aifoundry": "Openai",
-      "hidden-link: /app-insights-resource-id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/microsoft.insights/components/M37-function-app",
-      "ms-resource-usage": "azure-cloud-shell"
+      "environment": "student",
+      "managed_by": "terraform",
+      "project": "azure-import"
     },
-    "type": "Microsoft.Web/sites",
-    "_avm_module": "avm-res-web-site",
-    "_avm_status": "Available",
-    "_tf_resource": "Azure/avm-res-web-site/azurerm"
+    "type": "Microsoft.Web/sites"
   },
   {
     "changedTime": "2026-01-24T23:43:38.488138+00:00",
@@ -1374,10 +720,7 @@
     "resourceGroup": "m37-student-subscription",
     "sku": null,
     "tags": null,
-    "type": "microsoft.insights/actiongroups",
-    "_avm_module": null,
-    "_avm_status": "Native",
-    "_tf_resource": "azurerm_monitor_action_group"
+    "type": "microsoft.insights/actiongroups"
   },
   {
     "changedTime": "2026-01-24T23:43:39.822358+00:00",
@@ -1395,13 +738,10 @@
     "resourceGroup": "m37-student-subscription",
     "sku": null,
     "tags": {},
-    "type": "microsoft.alertsmanagement/smartDetectorAlertRules",
-    "_avm_module": null,
-    "_avm_status": "Native",
-    "_tf_resource": "azurerm_monitor_smart_detector_alert_rule"
+    "type": "microsoft.alertsmanagement/smartDetectorAlertRules"
   },
   {
-    "changedTime": "2026-01-26T03:27:35.677780+00:00",
+    "changedTime": "2026-03-13T12:45:40.099700+00:00",
     "createdTime": "2026-01-26T03:17:35.497351+00:00",
     "extendedLocation": null,
     "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.EventGrid/systemTopics/mmanthe37-6730771b-b436-4eaf-869c-3fee91d66505",
@@ -1415,14 +755,15 @@
     "provisioningState": "Succeeded",
     "resourceGroup": "m37-student-subscription",
     "sku": null,
-    "tags": null,
-    "type": "Microsoft.EventGrid/systemTopics",
-    "_avm_module": null,
-    "_avm_status": "Native",
-    "_tf_resource": "azurerm_eventgrid_system_topic"
+    "tags": {
+      "environment": "student",
+      "managed_by": "terraform",
+      "project": "azure-import"
+    },
+    "type": "Microsoft.EventGrid/systemTopics"
   },
   {
-    "changedTime": "2026-01-26T03:28:22.825652+00:00",
+    "changedTime": "2026-03-13T12:45:47.056992+00:00",
     "createdTime": "2026-01-26T03:18:22.580661+00:00",
     "extendedLocation": null,
     "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.EventGrid/systemTopics/m37studentsubscriptbf7c-b9a0ad14-b693-4d42-a230-fc30511f5ec1",
@@ -1436,14 +777,15 @@
     "provisioningState": "Succeeded",
     "resourceGroup": "m37-student-subscription",
     "sku": null,
-    "tags": null,
-    "type": "Microsoft.EventGrid/systemTopics",
-    "_avm_module": null,
-    "_avm_status": "Native",
-    "_tf_resource": "azurerm_eventgrid_system_topic"
+    "tags": {
+      "environment": "student",
+      "managed_by": "terraform",
+      "project": "azure-import"
+    },
+    "type": "Microsoft.EventGrid/systemTopics"
   },
   {
-    "changedTime": "2026-01-26T04:03:58.123193+00:00",
+    "changedTime": "2026-03-13T12:45:00.094865+00:00",
     "createdTime": "2026-01-26T03:53:57.735653+00:00",
     "extendedLocation": null,
     "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.KeyVault/vaults/m37-keyvault",
@@ -1457,14 +799,15 @@
     "provisioningState": "Succeeded",
     "resourceGroup": "m37-student-subscription",
     "sku": null,
-    "tags": {},
-    "type": "Microsoft.KeyVault/vaults",
-    "_avm_module": "avm-res-keyvault-vault",
-    "_avm_status": "Available",
-    "_tf_resource": "Azure/avm-res-keyvault-vault/azurerm"
+    "tags": {
+      "environment": "student",
+      "managed_by": "terraform",
+      "project": "azure-import"
+    },
+    "type": "Microsoft.KeyVault/vaults"
   },
   {
-    "changedTime": "2026-01-26T03:54:27.561013+00:00",
+    "changedTime": "2026-03-13T13:10:33.206150+00:00",
     "createdTime": "2026-01-26T03:54:16.009768+00:00",
     "extendedLocation": null,
     "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.Network/privateEndpoints/m37keyvault",
@@ -1478,11 +821,12 @@
     "provisioningState": "Succeeded",
     "resourceGroup": "m37-student-subscription",
     "sku": null,
-    "tags": {},
-    "type": "Microsoft.Network/privateEndpoints",
-    "_avm_module": "avm-res-network-privateendpoint",
-    "_avm_status": "Available",
-    "_tf_resource": "Azure/avm-res-network-privateendpoint/azurerm"
+    "tags": {
+      "environment": "student",
+      "managed_by": "terraform",
+      "project": "azure-import"
+    },
+    "type": "Microsoft.Network/privateEndpoints"
   },
   {
     "changedTime": "2026-01-26T04:04:26.840591+00:00",
@@ -1500,13 +844,10 @@
     "resourceGroup": "m37-student-subscription",
     "sku": null,
     "tags": {},
-    "type": "Microsoft.Network/networkInterfaces",
-    "_avm_module": null,
-    "_avm_status": "Native",
-    "_tf_resource": "azurerm_network_interface"
+    "type": "Microsoft.Network/networkInterfaces"
   },
   {
-    "changedTime": "2026-01-26T04:05:23.866279+00:00",
+    "changedTime": "2026-03-13T12:45:46.107064+00:00",
     "createdTime": "2026-01-26T03:54:52.680013+00:00",
     "extendedLocation": null,
     "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.Network/privateDnsZones/privatelink.vaultcore.azure.net",
@@ -1520,14 +861,15 @@
     "provisioningState": "Succeeded",
     "resourceGroup": "m37-student-subscription",
     "sku": null,
-    "tags": {},
-    "type": "Microsoft.Network/privateDnsZones",
-    "_avm_module": "avm-res-network-privatednszone",
-    "_avm_status": "Available",
-    "_tf_resource": "Azure/avm-res-network-privatednszone/azurerm"
+    "tags": {
+      "environment": "student",
+      "managed_by": "terraform",
+      "project": "azure-import"
+    },
+    "type": "Microsoft.Network/privateDnsZones"
   },
   {
-    "changedTime": "2026-01-26T04:05:55.799423+00:00",
+    "changedTime": "2026-03-13T13:02:39.700624+00:00",
     "createdTime": "2026-01-26T03:55:24.415353+00:00",
     "extendedLocation": null,
     "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.Network/privateDnsZones/privatelink.vaultcore.azure.net/virtualNetworkLinks/qdzmupyuoohlm",
@@ -1542,10 +884,7 @@
     "resourceGroup": "m37-student-subscription",
     "sku": null,
     "tags": null,
-    "type": "Microsoft.Network/privateDnsZones/virtualNetworkLinks",
-    "_avm_module": null,
-    "_avm_status": "Child",
-    "_tf_resource": "Child of avm-res-network-privatednszone"
+    "type": "Microsoft.Network/privateDnsZones/virtualNetworkLinks"
   },
   {
     "changedTime": "2026-01-26T04:53:47.991661+00:00",
@@ -1570,10 +909,7 @@
     "tags": {
       "hidden-title": "Key Vault Overview-m37"
     },
-    "type": "microsoft.insights/workbooks",
-    "_avm_module": null,
-    "_avm_status": "Native",
-    "_tf_resource": "azurerm_application_insights_workbook"
+    "type": "microsoft.insights/workbooks"
   },
   {
     "changedTime": "2026-01-26T05:09:15.377836+00:00",
@@ -1591,13 +927,10 @@
     "resourceGroup": "m37-student-subscription",
     "sku": null,
     "tags": {},
-    "type": "microsoft.insights/metricalerts",
-    "_avm_module": null,
-    "_avm_status": "Native",
-    "_tf_resource": "azurerm_monitor_metric_alert"
+    "type": "microsoft.insights/metricalerts"
   },
   {
-    "changedTime": "2026-01-26T07:01:38.114452+00:00",
+    "changedTime": "2026-03-13T12:45:25.239171+00:00",
     "createdTime": "2026-01-26T06:51:37.480487+00:00",
     "extendedLocation": null,
     "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/microsoft.insights/components/m37",
@@ -1611,14 +944,15 @@
     "provisioningState": "Succeeded",
     "resourceGroup": "m37-student-subscription",
     "sku": null,
-    "tags": {},
-    "type": "microsoft.insights/components",
-    "_avm_module": null,
-    "_avm_status": "Native",
-    "_tf_resource": "azurerm_application_insights"
+    "tags": {
+      "environment": "student",
+      "managed_by": "terraform",
+      "project": "azure-import"
+    },
+    "type": "microsoft.insights/components"
   },
   {
-    "changedTime": "2026-01-26T07:01:39.953107+00:00",
+    "changedTime": "2026-03-13T13:07:12.255253+00:00",
     "createdTime": "2026-01-26T06:51:38.647293+00:00",
     "extendedLocation": null,
     "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.Web/sites/m37",
@@ -1632,14 +966,15 @@
     "provisioningState": "Succeeded",
     "resourceGroup": "m37-student-subscription",
     "sku": null,
-    "tags": {},
-    "type": "Microsoft.Web/sites",
-    "_avm_module": "avm-res-web-site",
-    "_avm_status": "Available",
-    "_tf_resource": "Azure/avm-res-web-site/azurerm"
+    "tags": {
+      "environment": "student",
+      "managed_by": "terraform",
+      "project": "azure-import"
+    },
+    "type": "Microsoft.Web/sites"
   },
   {
-    "changedTime": "2026-02-06T20:20:44.826180+00:00",
+    "changedTime": "2026-03-14T19:31:14.761241+00:00",
     "createdTime": "2026-01-26T06:52:47.055510+00:00",
     "extendedLocation": null,
     "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.Portal/dashboards/a3972ab9-8b78-497f-b030-306150233054-dashboard",
@@ -1656,10 +991,7 @@
     "tags": {
       "hidden-title": "m37 Dashboard"
     },
-    "type": "Microsoft.Portal/dashboards",
-    "_avm_module": null,
-    "_avm_status": "Native",
-    "_tf_resource": "azurerm_portal_dashboard"
+    "type": "Microsoft.Portal/dashboards"
   },
   {
     "changedTime": "2026-01-26T07:11:40.820744+00:00",
@@ -1677,39 +1009,15 @@
     "resourceGroup": "m37-student-subscription",
     "sku": null,
     "tags": {},
-    "type": "microsoft.alertsmanagement/smartDetectorAlertRules",
-    "_avm_module": null,
-    "_avm_status": "Native",
-    "_tf_resource": "azurerm_monitor_smart_detector_alert_rule"
+    "type": "microsoft.alertsmanagement/smartDetectorAlertRules"
   },
   {
-    "changedTime": "2026-01-26T09:35:51.282515+00:00",
-    "createdTime": "2026-01-26T09:25:39.449828+00:00",
-    "extendedLocation": null,
-    "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/azureapp-auto-alerts-bccd64-mmanthe37_live_seminolestate_edu/providers/Microsoft.SaaS/resources/securityagent-m37",
-    "identity": null,
-    "kind": null,
-    "location": "global",
-    "managedBy": null,
-    "name": "securityagent-m37",
-    "plan": null,
-    "properties": null,
-    "provisioningState": "Succeeded",
-    "resourceGroup": "azureapp-auto-alerts-bccd64-mmanthe37_live_seminolestate_edu",
-    "sku": null,
-    "tags": {},
-    "type": "Microsoft.SaaS/resources",
-    "_avm_module": null,
-    "_avm_status": "Skip",
-    "_tf_resource": "Not Terraform-importable"
-  },
-  {
-    "changedTime": "2026-01-26T19:10:28.700066+00:00",
+    "changedTime": "2026-03-13T13:23:43.566796+00:00",
     "createdTime": "2026-01-26T19:00:06.918335+00:00",
     "extendedLocation": null,
     "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.CognitiveServices/accounts/m37-gandalf-brucelee-po-resource",
     "identity": {
-      "principalId": "db655f66-6695-4a28-b86c-6bbab6f4a8a9",
+      "principalId": "b3f6956e-487b-4fb4-a5fe-aa1ae266bef9",
       "tenantId": "287ac9b9-5d68-49ae-9502-97a2d50dd6bc",
       "type": "SystemAssigned",
       "userAssignedIdentities": null
@@ -1734,15 +1042,16 @@
       "createdAt": "2026-01-26T19:00:06.9402464Z",
       "createdBy": "mmanthe37@live.seminolestate.edu",
       "createdByType": "User",
-      "lastModifiedAt": "2026-01-26T19:00:06.9402464Z",
+      "lastModifiedAt": "2026-03-13T13:13:27.7641074Z",
       "lastModifiedBy": "mmanthe37@live.seminolestate.edu",
       "lastModifiedByType": "User"
     },
-    "tags": null,
-    "type": "Microsoft.CognitiveServices/accounts",
-    "_avm_module": "avm-res-cognitiveservices-account",
-    "_avm_status": "Available",
-    "_tf_resource": "Azure/avm-res-cognitiveservices-account/azurerm"
+    "tags": {
+      "environment": "student",
+      "managed_by": "terraform",
+      "project": "azure-import"
+    },
+    "type": "Microsoft.CognitiveServices/accounts"
   },
   {
     "changedTime": "2026-01-26T19:10:29.240303+00:00",
@@ -1773,13 +1082,10 @@
       "lastModifiedByType": "User"
     },
     "tags": null,
-    "type": "Microsoft.CognitiveServices/accounts/projects",
-    "_avm_module": null,
-    "_avm_status": "Skip",
-    "_tf_resource": "Child resource - managed via parent"
+    "type": "Microsoft.CognitiveServices/accounts/projects"
   },
   {
-    "changedTime": "2026-01-26T19:52:41.368156+00:00",
+    "changedTime": "2026-03-13T12:44:53.032362+00:00",
     "createdTime": "2026-01-26T19:42:40.936996+00:00",
     "extendedLocation": null,
     "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.Logic/workflows/m37-external-https",
@@ -1793,19 +1099,20 @@
     "provisioningState": "Succeeded",
     "resourceGroup": "m37-student-subscription",
     "sku": null,
-    "tags": null,
-    "type": "Microsoft.Logic/workflows",
-    "_avm_module": null,
-    "_avm_status": "Native",
-    "_tf_resource": "azurerm_logic_app_workflow"
+    "tags": {
+      "environment": "student",
+      "managed_by": "terraform",
+      "project": "azure-import"
+    },
+    "type": "Microsoft.Logic/workflows"
   },
   {
-    "changedTime": "2026-01-27T00:23:56.204357+00:00",
+    "changedTime": "2026-03-13T13:23:43.603081+00:00",
     "createdTime": "2026-01-27T00:13:36.167638+00:00",
     "extendedLocation": null,
     "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.CognitiveServices/accounts/m37-function-app-openai-resource",
     "identity": {
-      "principalId": "250e2d76-417d-4314-a541-dcd7695ac8e0",
+      "principalId": "53f93a97-c7dd-4538-b8ef-66d2d07b36cc",
       "tenantId": "287ac9b9-5d68-49ae-9502-97a2d50dd6bc",
       "type": "SystemAssigned",
       "userAssignedIdentities": null
@@ -1830,15 +1137,16 @@
       "createdAt": "2026-01-27T00:13:36.1956549Z",
       "createdBy": "mmanthe37@live.seminolestate.edu",
       "createdByType": "User",
-      "lastModifiedAt": "2026-01-27T00:13:36.1956549Z",
+      "lastModifiedAt": "2026-03-13T13:13:27.4829476Z",
       "lastModifiedBy": "mmanthe37@live.seminolestate.edu",
       "lastModifiedByType": "User"
     },
-    "tags": null,
-    "type": "Microsoft.CognitiveServices/accounts",
-    "_avm_module": "avm-res-cognitiveservices-account",
-    "_avm_status": "Available",
-    "_tf_resource": "Azure/avm-res-cognitiveservices-account/azurerm"
+    "tags": {
+      "environment": "student",
+      "managed_by": "terraform",
+      "project": "azure-import"
+    },
+    "type": "Microsoft.CognitiveServices/accounts"
   },
   {
     "changedTime": "2026-01-27T00:23:56.678836+00:00",
@@ -1869,18 +1177,15 @@
       "lastModifiedByType": "User"
     },
     "tags": null,
-    "type": "Microsoft.CognitiveServices/accounts/projects",
-    "_avm_module": null,
-    "_avm_status": "Skip",
-    "_tf_resource": "Child resource - managed via parent"
+    "type": "Microsoft.CognitiveServices/accounts/projects"
   },
   {
-    "changedTime": "2026-01-27T00:27:33.224577+00:00",
+    "changedTime": "2026-03-13T13:23:44.111016+00:00",
     "createdTime": "2026-01-27T00:17:11.956180+00:00",
     "extendedLocation": null,
     "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.CognitiveServices/accounts/m37-ai-forge-resource",
     "identity": {
-      "principalId": "0ffb20e7-33df-495c-bbfb-0dd2a3737e27",
+      "principalId": "165c81f5-e0d7-4fd6-8fd8-9530968234e9",
       "tenantId": "287ac9b9-5d68-49ae-9502-97a2d50dd6bc",
       "type": "SystemAssigned",
       "userAssignedIdentities": null
@@ -1905,15 +1210,16 @@
       "createdAt": "2026-01-27T00:17:11.9836079Z",
       "createdBy": "mmanthe37@live.seminolestate.edu",
       "createdByType": "User",
-      "lastModifiedAt": "2026-01-27T00:17:11.9836079Z",
+      "lastModifiedAt": "2026-03-13T13:13:27.6276339Z",
       "lastModifiedBy": "mmanthe37@live.seminolestate.edu",
       "lastModifiedByType": "User"
     },
-    "tags": null,
-    "type": "Microsoft.CognitiveServices/accounts",
-    "_avm_module": "avm-res-cognitiveservices-account",
-    "_avm_status": "Available",
-    "_tf_resource": "Azure/avm-res-cognitiveservices-account/azurerm"
+    "tags": {
+      "environment": "student",
+      "managed_by": "terraform",
+      "project": "azure-import"
+    },
+    "type": "Microsoft.CognitiveServices/accounts"
   },
   {
     "changedTime": "2026-01-27T00:27:33.583100+00:00",
@@ -1944,31 +1250,7 @@
       "lastModifiedByType": "User"
     },
     "tags": null,
-    "type": "Microsoft.CognitiveServices/accounts/projects",
-    "_avm_module": null,
-    "_avm_status": "Skip",
-    "_tf_resource": "Child resource - managed via parent"
-  },
-  {
-    "changedTime": "2026-02-04T06:22:51.381979+00:00",
-    "createdTime": "2026-02-04T06:12:51.272386+00:00",
-    "extendedLocation": null,
-    "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/dashboards/providers/Microsoft.ManagedIdentity/userAssignedIdentities/m37-dashboard-id",
-    "identity": null,
-    "kind": null,
-    "location": "eastus2",
-    "managedBy": null,
-    "name": "m37-dashboard-id",
-    "plan": null,
-    "properties": null,
-    "provisioningState": "Succeeded",
-    "resourceGroup": "dashboards",
-    "sku": null,
-    "tags": {},
-    "type": "Microsoft.ManagedIdentity/userAssignedIdentities",
-    "_avm_module": "avm-res-managedidentity-userassignedidentity",
-    "_avm_status": "Available",
-    "_tf_resource": "Azure/avm-res-managedidentity-userassignedidentity/azurerm"
+    "type": "Microsoft.CognitiveServices/accounts/projects"
   },
   {
     "changedTime": "2026-02-04T06:24:40.618192+00:00",
@@ -1986,51 +1268,10 @@
     "resourceGroup": "m37-student-subscription",
     "sku": null,
     "tags": {},
-    "type": "Microsoft.SaaS/resources",
-    "_avm_module": null,
-    "_avm_status": "Skip",
-    "_tf_resource": "Not Terraform-importable"
+    "type": "Microsoft.SaaS/resources"
   },
   {
-    "changedTime": "2026-02-05T00:50:29.630567+00:00",
-    "createdTime": "2026-02-05T00:26:41.200128+00:00",
-    "extendedLocation": null,
-    "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/azureapp-auto-alerts-bccd64-mmanthe37_live_seminolestate_edu/providers/Microsoft.Kusto/clusters/mmanthe37",
-    "identity": {
-      "principalId": "f70b684c-81b7-4117-8c97-ac4381847260",
-      "tenantId": "287ac9b9-5d68-49ae-9502-97a2d50dd6bc",
-      "type": "SystemAssigned",
-      "userAssignedIdentities": null
-    },
-    "kind": null,
-    "location": "eastus2",
-    "managedBy": null,
-    "name": "mmanthe37",
-    "plan": null,
-    "properties": null,
-    "provisioningState": "Succeeded",
-    "resourceGroup": "azureapp-auto-alerts-bccd64-mmanthe37_live_seminolestate_edu",
-    "sku": {
-      "capacity": 2,
-      "family": null,
-      "model": null,
-      "name": "Standard_E2a_v4",
-      "size": null,
-      "tier": "Standard"
-    },
-    "tags": {},
-    "type": "Microsoft.Kusto/clusters",
-    "zones": [
-      "1",
-      "3",
-      "2"
-    ],
-    "_avm_module": "avm-res-kusto-cluster",
-    "_avm_status": "Available",
-    "_tf_resource": "Azure/avm-res-kusto-cluster/azurerm"
-  },
-  {
-    "changedTime": "2026-03-12T20:30:05.159865+00:00",
+    "changedTime": "2026-03-13T12:45:30.508548+00:00",
     "createdTime": "2026-03-12T20:20:04.681659+00:00",
     "extendedLocation": null,
     "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.Purview/accounts/m37-purview-resource",
@@ -2064,10 +1305,202 @@
       "lastModifiedBy": "mmanthe37@live.seminolestate.edu",
       "lastModifiedByType": "User"
     },
+    "tags": {
+      "environment": "student",
+      "managed_by": "terraform",
+      "project": "azure-import"
+    },
+    "type": "Microsoft.Purview/accounts"
+  },
+  {
+    "changedTime": "2026-03-13T13:59:40.988577+00:00",
+    "createdTime": "2026-03-13T13:49:16.072329+00:00",
+    "extendedLocation": null,
+    "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.Storage/storageAccounts/mmanthe37tfstate",
+    "identity": null,
+    "kind": "StorageV2",
+    "location": "eastus",
+    "managedBy": null,
+    "name": "mmanthe37tfstate",
+    "plan": null,
+    "properties": null,
+    "provisioningState": "Succeeded",
+    "resourceGroup": "m37-student-subscription",
+    "sku": {
+      "capacity": null,
+      "family": null,
+      "model": null,
+      "name": "Standard_LRS",
+      "size": null,
+      "tier": "Standard"
+    },
     "tags": {},
-    "type": "Microsoft.Purview/accounts",
-    "_avm_module": null,
-    "_avm_status": "Native",
-    "_tf_resource": "azurerm_purview_account"
+    "type": "Microsoft.Storage/storageAccounts"
+  },
+  {
+    "changedTime": "2026-03-13T16:41:01.649501+00:00",
+    "createdTime": "2026-03-13T16:31:01.446078+00:00",
+    "extendedLocation": null,
+    "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.EventGrid/systemTopics/mmanthe37tfstate-61e5b420-ff48-4082-9634-cb21afeb76d9",
+    "identity": null,
+    "kind": null,
+    "location": "eastus",
+    "managedBy": null,
+    "name": "mmanthe37tfstate-61e5b420-ff48-4082-9634-cb21afeb76d9",
+    "plan": null,
+    "properties": null,
+    "provisioningState": "Succeeded",
+    "resourceGroup": "m37-student-subscription",
+    "sku": null,
+    "tags": null,
+    "type": "Microsoft.EventGrid/systemTopics"
+  },
+  {
+    "changedTime": "2026-03-14T01:19:24.107034+00:00",
+    "createdTime": "2026-03-14T01:08:50.445235+00:00",
+    "extendedLocation": null,
+    "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.Network/privateDnsZones/privatelink.redis.azure.net",
+    "identity": null,
+    "kind": null,
+    "location": "global",
+    "managedBy": null,
+    "name": "privatelink.redis.azure.net",
+    "plan": null,
+    "properties": null,
+    "provisioningState": "Succeeded",
+    "resourceGroup": "m37-student-subscription",
+    "sku": null,
+    "tags": null,
+    "type": "Microsoft.Network/privateDnsZones"
+  },
+  {
+    "changedTime": "2026-03-14T01:19:53.880620+00:00",
+    "createdTime": "2026-03-14T01:09:22.302128+00:00",
+    "extendedLocation": null,
+    "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.Network/privateDnsZones/privatelink.redis.azure.net/virtualNetworkLinks/hqzgttv2ujnzs",
+    "identity": null,
+    "kind": null,
+    "location": "global",
+    "managedBy": null,
+    "name": "privatelink.redis.azure.net/hqzgttv2ujnzs",
+    "plan": null,
+    "properties": null,
+    "provisioningState": "Succeeded",
+    "resourceGroup": "m37-student-subscription",
+    "sku": null,
+    "tags": null,
+    "type": "Microsoft.Network/privateDnsZones/virtualNetworkLinks"
+  },
+  {
+    "changedTime": "2026-03-14T17:00:22.373504+00:00",
+    "createdTime": "2026-03-14T16:50:08.800013+00:00",
+    "extendedLocation": null,
+    "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.ContainerRegistry/registries/m37acrreg",
+    "identity": null,
+    "kind": null,
+    "location": "eastus",
+    "managedBy": null,
+    "name": "m37acrreg",
+    "plan": null,
+    "properties": null,
+    "provisioningState": "Succeeded",
+    "resourceGroup": "m37-student-subscription",
+    "sku": {
+      "capacity": null,
+      "family": null,
+      "model": null,
+      "name": "Standard",
+      "size": null,
+      "tier": "Standard"
+    },
+    "systemData": {
+      "createdAt": "2026-03-14T16:50:08.8231763Z",
+      "createdBy": "mmanthe37@live.seminolestate.edu",
+      "createdByType": "User",
+      "lastModifiedAt": "2026-03-14T16:50:08.8231763Z",
+      "lastModifiedBy": "mmanthe37@live.seminolestate.edu",
+      "lastModifiedByType": "User"
+    },
+    "tags": {},
+    "type": "Microsoft.ContainerRegistry/registries"
+  },
+  {
+    "changedTime": "2026-03-14T20:04:17.305302+00:00",
+    "createdTime": "2026-03-14T19:54:17.080935+00:00",
+    "extendedLocation": null,
+    "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.KeyVault/vaults/m37keyvault",
+    "identity": null,
+    "kind": null,
+    "location": "eastus",
+    "managedBy": null,
+    "name": "m37keyvault",
+    "plan": null,
+    "properties": null,
+    "provisioningState": "Succeeded",
+    "resourceGroup": "m37-student-subscription",
+    "sku": null,
+    "tags": {},
+    "type": "Microsoft.KeyVault/vaults"
+  },
+  {
+    "changedTime": "2026-03-14T21:10:12.758039+00:00",
+    "createdTime": "2026-03-14T21:00:12.594130+00:00",
+    "extendedLocation": null,
+    "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.ManagedIdentity/userAssignedIdentities/m37-runtime-mi",
+    "identity": null,
+    "kind": null,
+    "location": "eastus",
+    "managedBy": null,
+    "name": "m37-runtime-mi",
+    "plan": null,
+    "properties": null,
+    "provisioningState": "Succeeded",
+    "resourceGroup": "m37-student-subscription",
+    "sku": null,
+    "tags": {},
+    "type": "Microsoft.ManagedIdentity/userAssignedIdentities"
+  },
+  {
+    "changedTime": "2026-03-14T21:10:48.248166+00:00",
+    "createdTime": "2026-03-14T21:00:48.140922+00:00",
+    "extendedLocation": null,
+    "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.ManagedIdentity/userAssignedIdentities/m37-cicd-mi",
+    "identity": null,
+    "kind": null,
+    "location": "eastus",
+    "managedBy": null,
+    "name": "m37-cicd-mi",
+    "plan": null,
+    "properties": null,
+    "provisioningState": "Succeeded",
+    "resourceGroup": "m37-student-subscription",
+    "sku": null,
+    "tags": {},
+    "type": "Microsoft.ManagedIdentity/userAssignedIdentities"
+  },
+  {
+    "changedTime": "2026-03-14T23:31:25.422782+00:00",
+    "createdTime": "2026-03-14T23:21:24.974704+00:00",
+    "extendedLocation": null,
+    "id": "/subscriptions/aef65f68-df04-4e66-88a0-c7764d32b686/resourceGroups/m37-student-subscription/providers/Microsoft.Web/serverFarms/m37azd-app-serviceplan",
+    "identity": null,
+    "kind": "linux",
+    "location": "westus3",
+    "managedBy": null,
+    "name": "m37azd-app-serviceplan",
+    "plan": null,
+    "properties": null,
+    "provisioningState": "Succeeded",
+    "resourceGroup": "m37-student-subscription",
+    "sku": {
+      "capacity": 1,
+      "family": "Pv3",
+      "model": null,
+      "name": "P0v3",
+      "size": "P0v3",
+      "tier": "Premium0V3"
+    },
+    "tags": null,
+    "type": "Microsoft.Web/serverFarms"
   }
 ]
